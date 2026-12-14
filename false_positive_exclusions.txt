@@ -16,9 +16,11 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
+Odysee
+Outgress
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -44,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
