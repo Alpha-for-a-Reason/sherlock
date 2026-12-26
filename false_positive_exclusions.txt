@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -15,6 +14,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
@@ -34,7 +34,6 @@ Spotify
 Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -46,5 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
